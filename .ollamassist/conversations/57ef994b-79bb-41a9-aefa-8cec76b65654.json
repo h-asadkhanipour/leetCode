@@ -2,10 +2,14 @@
   "id" : "57ef994b-79bb-41a9-aefa-8cec76b65654",
   "title" : "why answer doesn't print in terminal```java\npublic class Tes...",
   "createdAt" : 1785311377441,
-  "updatedAt" : 1785388685261,
+  "updatedAt" : 1785565900776,
   "messages" : [ {
     "role" : "USER",
     "content" : "why answer doesn't print in terminal```java\npublic class TestSolution\n{\n\tpublic static void main(String[] args)\n\t{\n\t\tSolution solution = new Solution();\n\t\tString answer;\n\t\tString[] test1 = {\"hi\", \"hello\"};\n\t\tanswer = solution.longestCommonPrefix(test1);\n\t\tSystem.out.print(answer);\n\t}\n}\n\n```",
     "timestamp" : 1785388685261
+  }, {
+    "role" : "USER",
+    "content" : "what is last number if nums is [1, 1, 1}```java\n\t\tint lastNumber = nums[nums.length - 1] + 1;\n```",
+    "timestamp" : 1785565900776
   } ]
 }
